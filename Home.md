@@ -1,8 +1,21 @@
-#Learning Exercise
-## First Lesson
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.shutterstock.com%2Fsearch%2Flearning&psig=AOvVaw0m41e5HN7BGxn9H_q4kqCg&ust=1678646731783000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCLiH7MLE1P0CFQAAAAAdAAAAABAE)
+#Learning Technical Writing
+In the following document, We will practice how to create markdown for technical documentation.
+
+## Exercise-1
+It includes following Tasks-
+1. Creating New Repo on GitHub
+2. Creating New Wiki on Github
+3. Creating a Markdown document with images and tables.
+
+|Table | Task | Status|
+|------|------|-------|
+|1| Image | Done|
+|2| Table | Done |
+
+_This is the ending of this document._
+
+## Reference
+
+[learning link](https://www.udemy.com/course/start-your-career-as-user-assistance-developer/learn/lecture/34831720#notes)
 
 
-***
-* control
-1. > 
